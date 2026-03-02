@@ -5,12 +5,17 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 
+// Pages
+import { HomePage } from "./pages/HomePage";
+import { ServerDetailsPage } from "./pages/ServerDetailsPage";
+import { SubmitServerPage } from "./pages/SubmitServerPage";
+
 function Router() {
   return (
     <Switch>
-      {/* Add pages below */}
-      {/* <Route path="/" component={Home}/> */}
-      {/* Fallback to 404 */}
+      <Route path="/" component={HomePage} />
+      <Route path="/server/:id" component={ServerDetailsPage} />
+      <Route path="/submit" component={SubmitServerPage} />
       <Route component={NotFound} />
     </Switch>
   );
