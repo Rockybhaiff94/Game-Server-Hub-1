@@ -1,0 +1,185 @@
+{
+  "colorScheme": "dark",
+  "fonts": [
+    {
+      "family": "Wotfard",
+      "role": "heading"
+    },
+    {
+      "family": "Univers",
+      "role": "body"
+    },
+    {
+      "family": "Helvetica Neue",
+      "role": "body"
+    },
+    {
+      "family": "Roboto",
+      "role": "body"
+    }
+  ],
+  "colors": {
+    "primary": "#9699AA",
+    "accent": "#1D48C8",
+    "background": "#050707",
+    "textPrimary": "#FFFFFF",
+    "link": "#1D48C8"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Univers",
+      "heading": "Wotfard"
+    },
+    "fontStacks": {
+      "heading": [
+        "Wotfard",
+        "Univers",
+        "Helvetica Neue",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Helvetica",
+        "Segoe UI",
+        "Roboto",
+        "Arial",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol"
+      ],
+      "body": [
+        "Wotfard",
+        "Univers",
+        "Helvetica Neue",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Helvetica",
+        "Segoe UI",
+        "Roboto",
+        "Arial",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol"
+      ],
+      "paragraph": [
+        "Wotfard",
+        "Univers",
+        "Helvetica Neue",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Helvetica",
+        "Segoe UI",
+        "Roboto",
+        "Arial",
+        "sans-serif",
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol"
+      ]
+    },
+    "fontSizes": {
+      "h1": "31.5px",
+      "h2": "31.5px",
+      "body": "13.5px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "5px"
+  },
+  "components": {
+    "input": {
+      "background": "transparent",
+      "textColor": "#F1F7FD",
+      "borderColor": null,
+      "borderRadius": "0px",
+      "borderRadiusCorners": {
+        "topLeft": "0px",
+        "topRight": "0px",
+        "bottomRight": "0px",
+        "bottomLeft": "0px"
+      },
+      "shadow": "none"
+    },
+    "buttonPrimary": {
+      "background": "#1D48C8",
+      "textColor": "#F1F7FD",
+      "borderRadius": "5.4px",
+      "borderRadiusCorners": {
+        "topLeft": "5.4px",
+        "topRight": "5.4px",
+        "bottomRight": "5.4px",
+        "bottomLeft": "5.4px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#17181C",
+      "textColor": "#F1F7FD",
+      "borderRadius": "0px",
+      "borderRadiusCorners": {
+        "topLeft": "0px",
+        "topRight": "0px",
+        "bottomRight": "0px",
+        "bottomLeft": "0px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.svg",
+    "favicon": "https://chunk.gg/safari-pinned-tab.svg",
+    "ogImage": "File saved at: attached_assets/ogImage.jpg",
+    "logoHref": "File saved at: attached_assets/logoHref.html",
+    "logoAlt": "Chunk.gg Logo"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 1,
+    "reasoning": "Selected #1 because it is visible, located in the header, links to the homepage, and has alt text matching the brand 'Chunk.gg'.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 4,
+      "text": "Learn more",
+      "reasoning": "Button #4 has a vibrant blue background (#1D48C8), which is the accent color and stands out as the primary call-to-action."
+    },
+    "secondary": {
+      "index": 3,
+      "text": "Learn more",
+      "reasoning": "Button #3 has a different dark background (#17181C) and serves as a secondary action with the text 'Learn more'."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "playful",
+    "energy": "medium",
+    "targetAudience": "Minecraft players and enthusiasts"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 1,
+        "selectedLogoReasoning": "Selected #1 because it is visible, located in the header, links to the homepage, and has alt text matching the brand 'Chunk.gg'.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}
